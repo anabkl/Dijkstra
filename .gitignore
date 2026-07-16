@@ -1,0 +1,3 @@
+campuspath
+*.o
+.DS_Store
